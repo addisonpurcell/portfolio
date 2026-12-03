@@ -21,10 +21,8 @@ Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ip
 
 This is how I solved the problem:
 
-image: /assets/images/DesignComparisons.jpeg
-imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
+![Comparisons of truss designs]({{ "/assets/images/DesignComparisons.jpeg" | relative_url }}){: .inline-image-r style="width: 200px"}
 
 
 Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
-
 
