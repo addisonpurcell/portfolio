@@ -15,24 +15,28 @@ As part of a class project, I constructed a pedestrian bridge that could withsta
 
 ![Bridge Requirements]({{ "/assets/images/RequirementsObjectives.jpeg" | relative_url }}){: align="center" style="width: 500px"}
 
-
+<br>
+<br>
 **Comparison of Designs:**
 
 ![Comparisons of truss designs]({{ "/assets/images/DesignComparisons.jpeg" | relative_url }}){: p align="center" style="width: 800px"}
 
 Increasing the number of panels, as represented in Truss Bridge II, increased the maximum tensile force by 26.9% and increased the maximum compressive force by 1.26%, when compared to Truss Bridge I. Decreasing the height of the bridge, as represented by Truss Bridge III, increased the maximum tensile force by 50% and increased the maximum compressive force by 41.5%, when compared to Truss Bridge I.
 
-
+<br>
+<br>
 **Comparison of Materials:**
 
 ![Comparisons of truss materials]({{ "/assets/images/MaterialComparisons.jpeg" | relative_url }}){: align="center" style="width: 500px"}
 
 Since wood is much less dense than metal, wooden bridges have a much smaller weight than metal bridges. The larger of the two areas (tension vs. compression) governs the area of each truss member. The required area for each floor beam is due to the stress in shear. Since the area required for Ponderosa Pine is greater than the area required for Sitka Spruce, but both materials have the same density, Sitka Spruce is the lighter choice. The area required for Sitka Spruce is 28.1% larger than for Douglas Fir and Western Hemlock, but the density is only 5.68% smaller. Since the density of Douglas Fir is greater than that of Western Hemlock, Western Hemlock is the lightest choice.
 
-
+<br>
+<br>
 **Final Design Values:**
 
 ![Final deflection, Factors of Safety, and Total Mass]({{ "/assets/images/FinalResults.jpeg" | relative_url }}){: p align="center" style="width: 800px"}
 
-
+<br>
+<br>
 **Comments:**
