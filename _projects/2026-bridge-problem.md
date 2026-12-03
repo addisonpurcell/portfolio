@@ -20,7 +20,7 @@ Comparison of Designs:
 
 ![Comparisons of truss designs]({{ "/assets/images/DesignComparisons.jpeg" | relative_url }}){: p align="center" style="width: 800px"}
 
-Increasing the number of panels, as represented in Truss Bridge II, increased the maximum tensile force by 26.9% and increased the maximum compressive force by 1.26%, when compared to Truss Bridge 1. Decreasing the height of the bridge, as represented by Truss Bridge III, increased the maximum tensile force by 50% and increased the maximum compressive force by 41.5%, when compared to Truss Bridge 1.
+Increasing the number of panels, as represented in Truss Bridge II, increased the maximum tensile force by 26.9% and increased the maximum compressive force by 1.26%, when compared to Truss Bridge I. Decreasing the height of the bridge, as represented by Truss Bridge III, increased the maximum tensile force by 50% and increased the maximum compressive force by 41.5%, when compared to Truss Bridge I.
 
 
 Comparison of materials:
