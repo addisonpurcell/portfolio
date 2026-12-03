@@ -9,20 +9,30 @@ featured: true   # change to true to always show this project on your home page
 image: /assets/images/DesignComparisons.jpeg
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
+Requirements/Objectives:
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+As part of a class project, I constructed a pedestrian bridge that could withstand the specified uniformly distributed vertical load, while maintaining the required factor of safety and minimizing the amount of material used to construct the bridge. The self-weight of the truss members was included in the final design verification. Additionally, the design was required to be rigid, symmetric about the centerline of the bridge, and constructed from straight members connected by idealized pin joints.
 
-As part of a class project...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
-
-
-Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+![Bridge Requirements]({{ "/assets/images/RequirementsObjectives.jpeg" | relative_url }}){: p align="center" style="width: 800px"}
 
 
-This is how I solved the problem:
+Comparison of Designs:
 
-![Comparisons of truss designs]({{ "/assets/images/DesignComparisons.jpeg" | relative_url }}){: .inline-image-r style="width: 200px"}
+![Comparisons of truss designs]({{ "/assets/images/DesignComparisons.jpeg" | relative_url }}){: p align="center" style="width: 800px"}
+
+Increasing the number of panels, as represented in Truss Bridge II, increased the maximum tensile force by 26.9% and increased the maximum compressive force by 1.26%, when compared to Truss Bridge 1. Decreasing the height of the bridge, as represented by Truss Bridge III, increased the maximum tensile force by 50% and increased the maximum compressive force by 41.5%, when compared to Truss Bridge 1.
 
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+Comparison of materials:
 
+![Comparisons of truss materials]({{ "/assets/images/MaterialComparisons.jpeg" | relative_url }}){: p align="center" style="width: 800px"}
+
+Since wood is much less dense than metal, wooden bridges have a much smaller weight than metal bridges. The larger of the two areas (tension vs. compression) governs the area of each truss member. The required area for each floor beam is due to the stress in shear. Since the area required for Ponderosa Pine is greater than the area required for Sitka Spruce, but both materials have the same density, Sitka Spruce is the lighter choice. The area required for Sitka Spruce is 28.1% larger than for Douglas Fir and Western Hemlock, but the density is only 5.68% smaller. Since the density of Douglas Fir is greater than that of Western Hemlock, Western Hemlock is the lightest choice.
+
+
+Final Design Values:
+
+![Final deflection, Factors of Safety, and Total Mass]({{ "/assets/images/FinalResults.jpeg" | relative_url }}){: p align="center" style="width: 800px"}
+
+
+Comments:
