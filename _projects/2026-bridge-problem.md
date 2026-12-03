@@ -13,7 +13,7 @@ Requirements/Objectives:
 
 As part of a class project, I constructed a pedestrian bridge that could withstand the specified uniformly distributed vertical load, while maintaining the required factor of safety and minimizing the amount of material used to construct the bridge. The self-weight of the truss members was included in the final design verification. Additionally, the design was required to be rigid, symmetric about the centerline of the bridge, and constructed from straight members connected by idealized pin joints.
 
-![Bridge Requirements]({{ "/assets/images/RequirementsObjectives.jpeg" | relative_url }}){: p align="center" style="width: 800px"}
+![Bridge Requirements]({{ "/assets/images/RequirementsObjectives.jpeg" | relative_url }}){: p align="center" style="width: 700px"}
 
 
 Comparison of Designs:
@@ -25,7 +25,7 @@ Increasing the number of panels, as represented in Truss Bridge II, increased th
 
 Comparison of materials:
 
-![Comparisons of truss materials]({{ "/assets/images/MaterialComparisons.jpeg" | relative_url }}){: p align="center" style="width: 800px"}
+![Comparisons of truss materials]({{ "/assets/images/MaterialComparisons.jpeg" | relative_url }}){: p align="center" style="width: 700px"}
 
 Since wood is much less dense than metal, wooden bridges have a much smaller weight than metal bridges. The larger of the two areas (tension vs. compression) governs the area of each truss member. The required area for each floor beam is due to the stress in shear. Since the area required for Ponderosa Pine is greater than the area required for Sitka Spruce, but both materials have the same density, Sitka Spruce is the lighter choice. The area required for Sitka Spruce is 28.1% larger than for Douglas Fir and Western Hemlock, but the density is only 5.68% smaller. Since the density of Douglas Fir is greater than that of Western Hemlock, Western Hemlock is the lightest choice.
 
