@@ -45,4 +45,5 @@ Since the truss bridge and loads are symmetric about the center of the bridge, t
 <br>
 **Comments:** 
 <br>
+<br>
 I chose wood for my design because it is much lighter than metals and more environmentally-friendly than plastic. After calculating the minimum possible area for the truss members and floor beams, I rounded the areas up to the nearest standard lumber size: 19mm x 38 mm for the truss members and 19mm x 114mm for the floor beams. This should allow for more efficient construction of the bridge, as no specially sized lumber needs to be ordered. Additionally, all of the wood should be treated to survive the damp Ithaca weather. The effects of snow and ice should also be considered to ensure the bridge will not fail under typical winter weather conditions.
