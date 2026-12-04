@@ -13,7 +13,7 @@ The system is a conventional vapor-compression refrigeration cycle consisting of
 <br>
 1 → 2 → 3 → 4 → 1
 
-![Cycle Schematic]({{ "/assets/images/CycleDiagram.jpg" | relative_url }}){: align="center" style="width: 500px"}
+![Cycle Schematic]({{ "/assets/images/CycleDiagram.jpg" | relative_url }}){: align="center" style="width: 400px"}
 
 <br>
 Use the following assumptions for both refrigerants:
@@ -39,7 +39,7 @@ Use the following assumptions for both refrigerants:
 <br>
 The following requirements apply to the original R-134a system and the replacement R-1234yf system.
 
-![Table of Design Requirements]({{ "/assets/images/Requirements.jpg" | relative_url }}){: p align="center" style="width: 800px"}
+![Table of Design Requirements]({{ "/assets/images/Requirements.jpg" | relative_url }}){: p align="center" style="width: 400px"}
 
 For this exercise, both saturation temperatures are held fixed during the refrigerant conversion. In an actual automobile, the condenser temperature is influenced by ambient temperature, condenser airflow, and heat-rejection rate. Holding it fixed here isolates the effects of changing refrigerant.
 
@@ -47,7 +47,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 <br>
 **R-1234yf Pressure Calculations:**
 
-![Pressure Calculations]({{ "/assets/images/Pressures.jpg" | relative_url }}){: align="center" style="width: 500px"}
+![Pressure Calculations]({{ "/assets/images/Pressures.jpg" | relative_url }}){: align="center" style="width: 400px"}
 
 <br>
 <br>
@@ -60,7 +60,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 <br>
 **R-1234yf Performance Calculations:**
 
-![R-1234yf Performance Calculations]({{ "/assets/images/Performance.jpg" | relative_url }}){: p align="center" style="width: 800px"}
+![R-1234yf Performance Calculations]({{ "/assets/images/Performance.jpg" | relative_url }}){: p align="center" style="width: 700px"}
 
 <br>
 <br>
