@@ -8,7 +8,7 @@ imagealt: Comparison of R-134a and R-1234yf
 ---
 
 ## System Description and Assumptions:
-
+<br>
 The system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator. 
 <br>The refrigerant follows the sequence: 1 → 2 → 3 → 4 → 1
 
@@ -48,7 +48,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 <br>
 
 ## R-1234yf Pressure Calculations:
-
+<br>
 <p align="center">
   <img src="/portfolio/assets/images/Pressures.jpg" alt="Pressure Calculations" width="400">
 </p>
@@ -56,7 +56,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 <br>
 
 ## R-1234yf State Properties:
-
+<br>
 <p align="center">
   <img src="/portfolio/assets/images/States.jpg" alt="R-1234yf State Properties Table" width="800">
   <img src="/portfolio/assets/images/StateCalcs.jpg" alt="R-1234yf State Properties Calculations" width="800">
@@ -65,7 +65,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 <br>
 
 ## R-1234yf Performance Calculations:
-
+<br>
 <p align="center">
   <img src="/portfolio/assets/images/Performance.jpg" alt="R-1234yf Performance Calculations" width="700">
 </p>
@@ -73,7 +73,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 <br>
 
 ## Comparison of R-134a and R-1234yf Performance:
-
+<br>
 <p align="center">
   <img src="/portfolio/assets/images/Comparison.jpg" alt="Performance Comparison Table" width="800">
 </p>
