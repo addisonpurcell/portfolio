@@ -11,7 +11,7 @@ imagealt: Technical Drawing of Assembled Truss Bridge
 
 The system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator. The refrigerant follows the sequence:
 <br>
-1 → 2 → 3 → 4 → 1
+> 1 → 2 → 3 → 4 → 1
 
 ![Cycle Schematic]({{ "/assets/images/CycleDiagram.jpg" | relative_url }}){: align="center" style="width: 400px"}
 
@@ -21,17 +21,17 @@ Use the following assumptions for both refrigerants:
 <br>
 • Steady-state operation.
 <br>
-• Negligible pressure losses in the evaporator, condenser, and connecting lines.
+- Negligible pressure losses in the evaporator, condenser, and connecting lines.
 <br>
-• Saturated vapor enters the compressor (zero suction superheat).
+- Saturated vapor enters the compressor (zero suction superheat).
 <br>
-• Saturated liquid leaves the condenser (zero liquid subcooling).
+- Saturated liquid leaves the condenser (zero liquid subcooling).
 <br>
-• The expansion valve is isenthalpic.
+- The expansion valve is isenthalpic.
 <br>
-• Compressor isentropic efficiency is 75% for both refrigerants.
+- Compressor isentropic efficiency is 75% for both refrigerants.
 <br>
-• Changes in kinetic and potential energy are negligible.
+- Changes in kinetic and potential energy are negligible.
 <br>
 <br>
 
