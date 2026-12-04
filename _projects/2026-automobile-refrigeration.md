@@ -3,8 +3,8 @@ layout: project
 title: Automobile Air-Conditioning System
 description: Class project with Refrigeration Cycle Analysis
 featured: true   # change to true to always show this project on your home page
-image:  /assets/images/PartDrawing2.JPG 
-imagealt: Technical Drawing of Assembled Truss Bridge 
+image:  /assets/images/Comparison.jpg 
+imagealt: Comparison of R-134a and R-1234yf
 ---
 
 **System Description and Assumptions:**
