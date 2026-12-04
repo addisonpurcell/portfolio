@@ -9,7 +9,9 @@ imagealt: Technical Drawing of Assembled Truss Bridge
 
 **System Description and Assumptions:**
 
-The system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator. The refrigerant follows the sequence 1 → 2 → 3 → 4 → 1
+The system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator. The refrigerant follows the sequence:
+<br>
+1 → 2 → 3 → 4 → 1
 
 ![Cycle Schematic]({{ "/assets/images/CycleDiagram.jpg" | relative_url }}){: align="center" style="width: 500px"}
 
