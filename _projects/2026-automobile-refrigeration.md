@@ -33,6 +33,7 @@ Use the following assumptions for both refrigerants:
 <br>
 • Changes in kinetic and potential energy are negligible.
 <br>
+<br>
 
 **Fixed Design Requirements:**
 <br>
