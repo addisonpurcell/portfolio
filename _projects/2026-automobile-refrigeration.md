@@ -13,7 +13,7 @@ The system is a conventional vapor-compression refrigeration cycle consisting of
 <br>The refrigerant follows the sequence: 1 → 2 → 3 → 4 → 1
 
 <p align="center">
-<![Cycle Schematic]({{ "/assets/images/CycleDiagram.jpg" | relative_url }}){: style="width: 400px"}/>
+  <img src="/portfolio/assets/images/CycleDiagram.jpg" alt="Cycle Schematic" width="400"> 
 </p>
 
 <br>
@@ -41,7 +41,7 @@ Use the following assumptions for both refrigerants:
 The following requirements apply to the original R-134a system and the replacement R-1234yf system.
 
 <p align="center">
-<![Table of Design Requirements]({{ "/assets/images/Requirements.jpg" | relative_url }}){: style="width: 400px"}/>
+  <img src="/portfolio/assets/images/Requirements.jpg" alt="Table of Design Requirements" width="400">
 </p>
 
 For this exercise, both saturation temperatures are held fixed during the refrigerant conversion. In an actual automobile, the condenser temperature is influenced by ambient temperature, condenser airflow, and heat-rejection rate. Holding it fixed here isolates the effects of changing refrigerant.
@@ -52,7 +52,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 ## R-1234yf Pressure Calculations:
 
 <p align="center">
-<![Pressure Calculations]({{ "/assets/images/Pressures.jpg" | relative_url }}){: style="width: 400px"}/>
+  <img src="/portfolio/assets/images/Pressures.jpg" alt="Pressure Calculations" width="400">
 </p>
 
 <br>
@@ -61,9 +61,11 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 ## R-1234yf State Properties:
 
 <p align="center">
-<![R-1234yf State Properties Table]({{ "/assets/images/States.jpg" | relative_url }}){: style="width: 800px"}
-![R-1234yf State Properties Calculations]({{ "/assets/images/StateCalcs.jpg" | relative_url }}){: style="width: 800px"}/>
+  <img src="/portfolio/assets/images/States.jpg" alt="R-1234yf State Properties Table" width="800">
+  <img src="/portfolio/assets/images/StateCalcs.jpg" alt="R-1234yf State Properties Calculations" width="800">
 </p>
+
+ 
 
 <br>
 <br>
@@ -71,7 +73,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 ## R-1234yf Performance Calculations:
 
 <p align="center">
-<![R-1234yf Performance Calculations]({{ "/assets/images/Performance.jpg" | relative_url }}){: style="width: 700px"}/>
+  <img src="/portfolio/assets/images/Performance.jpg" alt="R-1234yf Performance Calculations" width="700">
 </p>
 
 <br>
