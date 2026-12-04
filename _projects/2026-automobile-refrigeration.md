@@ -9,17 +9,15 @@ imagealt: Technical Drawing of Assembled Truss Bridge
 
 **System Description and Assumptions:**
 
-The system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator. The refrigerant follows the sequence:
-<br>
-> 1 → 2 → 3 → 4 → 1
+The system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator. 
+<br>The refrigerant follows the sequence: 1 → 2 → 3 → 4 → 1
 
 ![Cycle Schematic]({{ "/assets/images/CycleDiagram.jpg" | relative_url }}){: align="center" style="width: 400px"}
 
 <br>
 Use the following assumptions for both refrigerants:
 <br>
-<br>
-• Steady-state operation.
+- Steady-state operation.
 <br>
 - Negligible pressure losses in the evaporator, condenser, and connecting lines.
 <br>
@@ -32,6 +30,7 @@ Use the following assumptions for both refrigerants:
 - Compressor isentropic efficiency is 75% for both refrigerants.
 <br>
 - Changes in kinetic and potential energy are negligible.
+
 <br>
 <br>
 
@@ -45,12 +44,14 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 
 <br>
 <br>
+
 **R-1234yf Pressure Calculations:**
 
 ![Pressure Calculations]({{ "/assets/images/Pressures.jpg" | relative_url }}){: align="center" style="width: 400px"}
 
 <br>
 <br>
+
 **R-1234yf State Properties:**
 
 ![R-1234yf State Properties Table]({{ "/assets/images/States.jpg" | relative_url }}){: p align="center" style="width: 800px"}
@@ -58,12 +59,14 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 
 <br>
 <br>
+
 **R-1234yf Performance Calculations:**
 
 ![R-1234yf Performance Calculations]({{ "/assets/images/Performance.jpg" | relative_url }}){: p align="center" style="width: 700px"}
 
 <br>
 <br>
+
 **Comparison of R-134a and R-1234yf Performance:** 
 
 ![Performance Comparison Table]({{ "/assets/images/Comparison.jpg" | relative_url }}){: p align="center" style="width: 800px"}
