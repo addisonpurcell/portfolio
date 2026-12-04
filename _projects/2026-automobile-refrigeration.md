@@ -16,7 +16,6 @@ The system is a conventional vapor-compression refrigeration cycle consisting of
   <img src="/portfolio/assets/images/CycleDiagram.jpg" alt="Cycle Schematic" width="400"> 
 </p>
 
-<br>
 Use the following assumptions for both refrigerants:
 <br>
 - Steady-state operation.
