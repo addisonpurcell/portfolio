@@ -10,6 +10,8 @@ image:  /assets/images/PartDrawing1.JPG | /assets/images/PartDrawing2.JPG
 imagealt: Technical Drawing of Individual Bridge Parts | Technical Drawing of Assembled Truss Bridge 
 ---
 
+![Bridge Requirements]({{ "/assets/images/PartDrawing1.JPG" | relative_url }}){: align="center" style="width: 500px"} | ![Bridge Requirements]({{ "/assets/images/PartDrawing2.JPG" | relative_url }}){: align="center" style="width: 500px"}
+
 **Requirements/Objectives:**
 
 As part of a class project, I constructed a pedestrian bridge that could withstand the specified uniformly distributed vertical load, while maintaining the required factor of safety and minimizing the amount of material used to construct the bridge. The self-weight of the truss members was included in the final design verification. Additionally, the design was required to be rigid, symmetric about the centerline of the bridge, and constructed from straight members connected by idealized pin joints.
