@@ -24,7 +24,7 @@ As part of a class project, I constructed a pedestrian bridge that could withsta
 
 ![Comparison of Truss Designs]({{ "/assets/images/DesignComparisons.jpeg" | relative_url }}){: p align="center" style="width: 800px"}
 
-![Method of Joints Example]({{ "/assets/images/MethodofJoints.jpg" | relative_url }}){: .inline-image-r style="width: 800px"}
+![Method of Joints Example]({{ "/assets/images/MethodofJoints.jpg" | relative_url }}){: .inline-image-r style="width: 500px"}
 
 I used the method of joints to determine the force in each member of my first truss, then translated these equations into a spreadsheet to use for other truss designs. Increasing the number of panels, as represented in Truss Bridge II, increased the maximum tensile force by 26.9% and increased the maximum compressive force by 1.26%, when compared to Truss Bridge I. Decreasing the height of the bridge, as represented by Truss Bridge III, increased the maximum tensile force by 50% and increased the maximum compressive force by 41.5%, when compared to Truss Bridge I.
 
