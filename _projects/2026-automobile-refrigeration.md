@@ -7,7 +7,7 @@ image:  /assets/images/Comparison.jpg
 imagealt: Comparison of R-134a and R-1234yf
 ---
 
-### System Description and Assumptions:
+## System Description and Assumptions:
 
 The system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator. 
 <br>The refrigerant follows the sequence: 1 → 2 → 3 → 4 → 1
