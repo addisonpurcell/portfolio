@@ -11,7 +11,7 @@ imagealt: Technical Drawing of Assembled Truss Bridge
 ---
 
 <p align="center">
-<![Technical Drawing of Individual Bridge Pieces]({{ "/assets/images/PartDrawing1.JPG" | relative_url }}){: style="width: 800px"}> 
+  <img src="/portfolio/assets/images/PartDrawing1.JPG" alt="Technical Drawing of Individual Bridge Pieces" width="800">
 </p>
 
 ## Requirements/Objectives:
@@ -19,7 +19,7 @@ imagealt: Technical Drawing of Assembled Truss Bridge
 As part of a class project, I constructed a pedestrian bridge that could withstand the specified uniformly distributed vertical load, while maintaining the required factor of safety and minimizing the amount of material used to construct the bridge. The self-weight of the truss members was included in the final design verification. Additionally, the design was required to be rigid, symmetric about the centerline of the bridge, and constructed from straight members connected by idealized pin joints.
 
 <p align="center">
-<![Bridge Requirements]({{ "/assets/images/RequirementsObjectives.jpeg" | relative_url }}){: style="width: 500px"}>
+  <img src="/portfolio/assets/images/RequirementsObjectives.jpeg" alt="Bridge Requirements" width="500">
 </p>
 
 <br>
@@ -28,7 +28,7 @@ As part of a class project, I constructed a pedestrian bridge that could withsta
 ## Comparison of Designs:
 
 <p align="center">
-<![Comparison of Truss Designs]({{ "/assets/images/DesignComparisons.jpeg" | relative_url }}){: style="width: 800px"}>
+  <img src="/portfolio/assets/images/DesignComparisons.jpeg" alt="Comparison of Truss Designs" width="800">
 </p>
 
 ![Method of Joints Example]({{ "/assets/images/MethodofJoints.jpg" | relative_url }}){: .inline-image-r style="width: 150px"}
@@ -41,8 +41,8 @@ I used the method of joints to determine the force in each member of my first tr
 ## Comparison of Materials:
 
 <p align="center">
-<![Comparisons of Truss Materials]({{ "/assets/images/MaterialComparisons.jpeg" | relative_url }}){: style="width: 500px"}
-![Comparisons of Member Areas]({{ "/assets/images/Areas.jpeg" | relative_url }}){: p align="center" style="width: 500px"}>
+  <img src="/portfolio/assets/images/MaterialComparisons.jpeg" alt="Comparison of Truss Materials" width="500">
+  <img src="/portfolio/assets/images/Areas.jpeg" alt="Comparison of Member Areas" width="500">
 </p>
 
 Since wood is much less dense than metal, wooden bridges have a much smaller weight than metal bridges. The larger of the two areas (tension vs. compression) governs the area of each truss member. The required area for each floor beam is due to the stress in shear. Since the area required for Ponderosa Pine is greater than the area required for Sitka Spruce, but both materials have the same density, Sitka Spruce is the lighter choice. The area required for Sitka Spruce is 28.1% larger than for Douglas Fir and Western Hemlock, but the density is only 5.68% smaller. Since the density of Douglas Fir is greater than that of Western Hemlock, Western Hemlock is the lightest choice.
@@ -52,7 +52,7 @@ Since wood is much less dense than metal, wooden bridges have a much smaller wei
 
 ## Final Design Values:
 <p align="center">
-<![Final deflection, Factors of Safety, and Total Mass]({{ "/assets/images/FinalValues.jpeg" | relative_url }}){: style="width: 800px"}>
+   <img src="/portfolio/assets/images/FinalValues.jpeg" alt="Final deflection, Factors of Safety, and Total Mass" width="800">
 </p>
 
 Since the truss bridge and loads are symmetric about the center of the bridge, the greatest deflection occurs in the middle of the bridge. Thus, I performed the unit-load method at point D.
