@@ -13,9 +13,9 @@ imagealt: Technical Drawing of Assembled Truss Bridge
 <p align="center">
   <img src="/portfolio/assets/images/PartDrawing1.JPG" alt="Technical Drawing of Individual Bridge Pieces" width="800">
 </p>
-
+<br>
 ## Requirements/Objectives:
-
+<br>
 As part of a class project, I constructed a pedestrian bridge that could withstand the specified uniformly distributed vertical load, while maintaining the required factor of safety and minimizing the amount of material used to construct the bridge. The self-weight of the truss members was included in the final design verification. Additionally, the design was required to be rigid, symmetric about the centerline of the bridge, and constructed from straight members connected by idealized pin joints.
 
 <p align="center">
@@ -25,7 +25,7 @@ As part of a class project, I constructed a pedestrian bridge that could withsta
 <br>
 
 ## Comparison of Designs:
-
+<br>
 <p align="center">
   <img src="/portfolio/assets/images/DesignComparisons.jpeg" alt="Comparison of Truss Designs" width="800">
 </p>
@@ -37,7 +37,7 @@ I used the method of joints to determine the force in each member of my first tr
 <br>
 
 ## Comparison of Materials:
-
+<br>
 <p align="center">
   <img src="/portfolio/assets/images/MaterialComparisons.jpeg" alt="Comparison of Truss Materials" width="500">
   <img src="/portfolio/assets/images/Areas.jpeg" alt="Comparison of Member Areas" width="500">
@@ -48,6 +48,7 @@ Since wood is much less dense than metal, wooden bridges have a much smaller wei
 <br>
 
 ## Final Design Values:
+<br>
 <p align="center">
    <img src="/portfolio/assets/images/FinalValues.jpeg" alt="Final deflection, Factors of Safety, and Total Mass" width="800">
 </p>
@@ -57,5 +58,5 @@ Since the truss bridge and loads are symmetric about the center of the bridge, t
 <br>
 
 ## Comments:
-
+<br>
 I chose wood for my design because it is much lighter than metals and more environmentally-friendly than plastic. After calculating the minimum possible area for the truss members and floor beams, I rounded the areas up to the nearest standard lumber size: 19mm x 38 mm for the truss members and 19mm x 114mm for the floor beams. This should allow for more efficient construction of the bridge, as no specially sized lumber needs to be ordered. Additionally, all of the wood should be treated to survive the damp Ithaca weather. The effects of snow and ice should also be considered to ensure the bridge will not fail under typical winter weather conditions.
