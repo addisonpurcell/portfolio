@@ -6,11 +6,11 @@ technologies:
   - SolidWorks
   - Google Sheets
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/PartDrawing1.JPG
-imagealt: Technical Drawing of Individual Bridge Parts
-image: /assets/images/PartDrawing2.JPG
-imagealt: Technical Drawing of Assembled Truss Bridge
 ---
+
+| ![Technical Drawing of Individual Bridge Parts]({{ "/assets/images/PartDrawing1.JPG" | ![Technical Drawing of Assembled Truss Bridge]({{ "/assets/images/PartDrawing2.JPG" |
+:---:
+
 **Requirements/Objectives:**
 
 As part of a class project, I constructed a pedestrian bridge that could withstand the specified uniformly distributed vertical load, while maintaining the required factor of safety and minimizing the amount of material used to construct the bridge. The self-weight of the truss members was included in the final design verification. Additionally, the design was required to be rigid, symmetric about the centerline of the bridge, and constructed from straight members connected by idealized pin joints.
