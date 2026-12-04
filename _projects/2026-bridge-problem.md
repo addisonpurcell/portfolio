@@ -10,7 +10,7 @@ image:  /assets/images/PartDrawing1.JPG | /assets/images/PartDrawing2.JPG
 imagealt: Technical Drawing of Individual Bridge Parts | Technical Drawing of Assembled Truss Bridge 
 ---
 
-![Bridge Requirements]({{ "/assets/images/PartDrawing1.JPG" | relative_url }}){: align="center" style="width: 500px"} | ![Bridge Requirements]({{ "/assets/images/PartDrawing2.JPG" | relative_url }}){: align="center" style="width: 500px"}
+![Bridge Requirements]({{ "/assets/images/PartDrawing1.JPG" | relative_url }}){: align="center" style="width: 800px"} | ![Bridge Requirements]({{ "/assets/images/PartDrawing2.JPG" | relative_url }}){: align="center" style="width: 800px"}
 
 **Requirements/Objectives:**
 
