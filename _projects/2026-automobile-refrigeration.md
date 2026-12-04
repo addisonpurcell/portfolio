@@ -80,7 +80,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 ##**Comparison of R-134a and R-1234yf Performance:** 
 
 <p align="center">
-<![Performance Comparison Table]({{ "/assets/images/Comparison.jpg" | relative_url }}){: style="width: 800px"}/>
+  <img src="/portfolio/assets/images/Comparison.jpg" alt="Performance Comparison Table" width="800">
 </p>
 
 Changing the system from R-134a to R-1234yf affects the refrigerant mass flow rate, the compressor inlet volumetric flow rate, the compressor displacement, the compressor power, the cooling coefficient of performance, the condenser heat-rejection requirement, and the operating pressures at the evaporator and condenser. Consequently, for the cooling capacity and evaporator temperature to remain unchanged, the condenser and expansion valve must be redesigned to compensate for these changes. For example, the compressor displacement increases by 14.50%, so the compressor in the system using the R-1234yf refrigerant may need to have a 14.50% larger displacement to maintain the required cooling capacity.
