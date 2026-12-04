@@ -3,7 +3,7 @@ layout: project
 title: Automobile Air-Conditioning System
 description: Class project with Refrigeration Cycle Analysis
 featured: true   # change to true to always show this project on your home page
-image: assets/images/Comparison.jpg
+image: /assets/images/BiggerComparison.jpeg
 imagealt: Comparison of R-134a and R-1234yf
 ---
 
