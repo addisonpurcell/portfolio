@@ -7,7 +7,7 @@ image:  /assets/images/Comparison.jpg
 imagealt: Comparison of R-134a and R-1234yf
 ---
 
-**System Description and Assumptions:**
+##**System Description and Assumptions:**
 
 The system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator. 
 <br>The refrigerant follows the sequence: 1 → 2 → 3 → 4 → 1
@@ -36,7 +36,7 @@ Use the following assumptions for both refrigerants:
 <br>
 <br>
 
-**Fixed Design Requirements:**
+##**Fixed Design Requirements:**
 <br>
 The following requirements apply to the original R-134a system and the replacement R-1234yf system.
 
@@ -49,7 +49,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 <br>
 <br>
 
-**R-1234yf Pressure Calculations:**
+##**R-1234yf Pressure Calculations:**
 
 <p align="center">
 <![Pressure Calculations]({{ "/assets/images/Pressures.jpg" | relative_url }}){: style="width: 400px"}/>
@@ -58,7 +58,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 <br>
 <br>
 
-**R-1234yf State Properties:**
+##**R-1234yf State Properties:**
 
 <p align="center">
 <![R-1234yf State Properties Table]({{ "/assets/images/States.jpg" | relative_url }}){: style="width: 800px"}
@@ -68,7 +68,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 <br>
 <br>
 
-**R-1234yf Performance Calculations:**
+##**R-1234yf Performance Calculations:**
 
 <p align="center">
 <![R-1234yf Performance Calculations]({{ "/assets/images/Performance.jpg" | relative_url }}){: style="width: 700px"}/>
@@ -77,7 +77,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 <br>
 <br>
 
-**Comparison of R-134a and R-1234yf Performance:** 
+##**Comparison of R-134a and R-1234yf Performance:** 
 
 <p align="center">
 <![Performance Comparison Table]({{ "/assets/images/Comparison.jpg" | relative_url }}){: style="width: 800px"}/>
