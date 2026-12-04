@@ -34,7 +34,6 @@ Use the following assumptions for both refrigerants:
 - Changes in kinetic and potential energy are negligible.
 
 <br>
-<br>
 
 ## Fixed Design Requirements:
 <br>
@@ -47,7 +46,6 @@ The following requirements apply to the original R-134a system and the replaceme
 For this exercise, both saturation temperatures are held fixed during the refrigerant conversion. In an actual automobile, the condenser temperature is influenced by ambient temperature, condenser airflow, and heat-rejection rate. Holding it fixed here isolates the effects of changing refrigerant.
 
 <br>
-<br>
 
 ## R-1234yf Pressure Calculations:
 
@@ -55,7 +53,6 @@ For this exercise, both saturation temperatures are held fixed during the refrig
   <img src="/portfolio/assets/images/Pressures.jpg" alt="Pressure Calculations" width="400">
 </p>
 
-<br>
 <br>
 
 ## R-1234yf State Properties:
@@ -65,9 +62,6 @@ For this exercise, both saturation temperatures are held fixed during the refrig
   <img src="/portfolio/assets/images/StateCalcs.jpg" alt="R-1234yf State Properties Calculations" width="800">
 </p>
 
- 
-
-<br>
 <br>
 
 ## R-1234yf Performance Calculations:
@@ -76,7 +70,6 @@ For this exercise, both saturation temperatures are held fixed during the refrig
   <img src="/portfolio/assets/images/Performance.jpg" alt="R-1234yf Performance Calculations" width="700">
 </p>
 
-<br>
 <br>
 
 ## Comparison of R-134a and R-1234yf Performance:
