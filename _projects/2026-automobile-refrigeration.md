@@ -16,18 +16,27 @@ The system is a conventional vapor-compression refrigeration cycle consisting of
 <br>
 Use the following assumptions for both refrigerants:
 <br>
+<br>
 • Steady-state operation.
+<br>
 • Negligible pressure losses in the evaporator, condenser, and connecting lines.
+<br>
 • Saturated vapor enters the compressor (zero suction superheat).
+<br>
 • Saturated liquid leaves the condenser (zero liquid subcooling).
-• The expansion valve is isenthalpic: h4 = h3.
+<br>
+• The expansion valve is isenthalpic.
+<br>
 • Compressor isentropic efficiency is 75% for both refrigerants.
+<br>
 • Changes in kinetic and potential energy are negligible.
+<br>
 
 **Fixed Design Requirements:**
+<br>
 The following requirements apply to the original R-134a system and the replacement R-1234yf system.
 
-![Table of Design Requirements]({{ "/assets/images/Requriements.jpg" | relative_url }}){: p align="center" style="width: 800px"}
+![Table of Design Requirements]({{ "/assets/images/Requirements.jpg" | relative_url }}){: p align="center" style="width: 800px"}
 
 For this exercise, both saturation temperatures are held fixed during the refrigerant conversion. In an actual automobile, the condenser temperature is influenced by ambient temperature, condenser airflow, and heat-rejection rate. Holding it fixed here isolates the effects of changing refrigerant.
 
@@ -46,12 +55,14 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 
 <br>
 <br>
-**R-1234yf Performance Calculations:** 
+**R-1234yf Performance Calculations:**
+
 ![R-1234yf Performance Calculations]({{ "/assets/images/Performance.jpg" | relative_url }}){: p align="center" style="width: 800px"}
 
 <br>
 <br>
 **Comparison of R-134a and R-1234yf Performance:** 
+
 ![Performance Comparison Table]({{ "/assets/images/Comparison.jpg" | relative_url }}){: p align="center" style="width: 800px"}
 
 Changing the system from R-134a to R-1234yf affects the refrigerant mass flow rate, the compressor inlet volumetric flow rate, the compressor displacement, the compressor power, the cooling coefficient of performance, the condenser heat-rejection requirement, and the operating pressures at the evaporator and condenser. Consequently, for the cooling capacity and evaporator temperature to remain unchanged, the condenser and expansion valve must be redesigned to compensate for these changes. For example, the compressor displacement increases by 14.50%, so the compressor in the system using the R-1234yf refrigerant may need to have a 14.50% larger displacement to maintain the required cooling capacity.
