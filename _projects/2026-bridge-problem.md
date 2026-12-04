@@ -6,10 +6,9 @@ technologies:
   - SolidWorks
   - Google Sheets
 featured: true   # change to true to always show this project on your home page
+image:  /assets/images/PartDrawing1.JPG | /assets/images/PartDrawing2.JPG 
+imagealt: Technical Drawing of Individual Bridge Parts | Technical Drawing of Assembled Truss Bridge 
 ---
-
-| ![Technical Drawing of Individual Bridge Parts]({{ "/assets/images/PartDrawing1.JPG" | ![Technical Drawing of Assembled Truss Bridge]({{ "/assets/images/PartDrawing2.JPG" |
-:---:
 
 **Requirements/Objectives:**
 
