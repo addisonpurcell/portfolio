@@ -6,11 +6,11 @@ technologies:
   - SolidWorks
   - Google Sheets
 featured: true   # change to true to always show this project on your home page
-image:  /assets/images/PartDrawing1.JPG | /assets/images/PartDrawing2.JPG 
-imagealt: Technical Drawing of Individual Bridge Parts | Technical Drawing of Assembled Truss Bridge 
+image:  /assets/images/PartDrawing2.JPG 
+imagealt: Technical Drawing of Assembled Truss Bridge 
 ---
 
-![Bridge Requirements]({{ "/assets/images/PartDrawing1.JPG" | relative_url }}){: align="center" style="width: 800px"} | ![Bridge Requirements]({{ "/assets/images/PartDrawing2.JPG" | relative_url }}){: align="center" style="width: 800px"}
+![Technical Drawing of Individual Bridge Pieces]({{ "/assets/images/PartDrawing1.JPG" | relative_url }}){: align="center" style="width: 800px"} 
 
 **Requirements/Objectives:**
 
@@ -24,7 +24,7 @@ As part of a class project, I constructed a pedestrian bridge that could withsta
 
 ![Comparisons of truss designs]({{ "/assets/images/DesignComparisons.jpeg" | relative_url }}){: p align="center" style="width: 800px"}
 
-Increasing the number of panels, as represented in Truss Bridge II, increased the maximum tensile force by 26.9% and increased the maximum compressive force by 1.26%, when compared to Truss Bridge I. Decreasing the height of the bridge, as represented by Truss Bridge III, increased the maximum tensile force by 50% and increased the maximum compressive force by 41.5%, when compared to Truss Bridge I.
+I used the method of joints to determine the force in each member of my first truss, then translated these equations into a spreadsheet to use for other truss designs. Increasing the number of panels, as represented in Truss Bridge II, increased the maximum tensile force by 26.9% and increased the maximum compressive force by 1.26%, when compared to Truss Bridge I. Decreasing the height of the bridge, as represented by Truss Bridge III, increased the maximum tensile force by 50% and increased the maximum compressive force by 41.5%, when compared to Truss Bridge I.
 
 <br>
 <br>
