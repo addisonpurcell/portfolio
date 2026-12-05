@@ -13,7 +13,7 @@ The system is a conventional vapor-compression refrigeration cycle consisting of
 <br>The refrigerant follows the sequence: 1 → 2 → 3 → 4 → 1
 
 <p align="center">
-  <img src="/portfolio/assets/images/CycleDiagram.jpg" alt="Cycle Schematic" width="400"> 
+  <img src="/portfolio/assets/images/CycleDiagram.jpg" alt="Cycle Schematic" width="350"> 
 </p>
 
 Use the following assumptions for both refrigerants:
@@ -39,7 +39,7 @@ Use the following assumptions for both refrigerants:
 The following requirements apply to the original R-134a system and the replacement R-1234yf system.
 
 <p align="center">
-  <img src="/portfolio/assets/images/Requirements.jpg" alt="Table of Design Requirements" width="400">
+  <img src="/portfolio/assets/images/Requirements.jpg" alt="Table of Design Requirements" width="350">
 </p>
 
 For this exercise, both saturation temperatures are held fixed during the refrigerant conversion. In an actual automobile, the condenser temperature is influenced by ambient temperature, condenser airflow, and heat-rejection rate. Holding it fixed here isolates the effects of changing refrigerant.
@@ -49,7 +49,7 @@ For this exercise, both saturation temperatures are held fixed during the refrig
 ## R-1234yf Pressure Calculations:
 <br>
 <p align="center">
-  <img src="/portfolio/assets/images/Pressures.jpg" alt="Pressure Calculations" width="400">
+  <img src="/portfolio/assets/images/Pressures.jpg" alt="Pressure Calculations" width="350">
 </p>
 
 <br>
