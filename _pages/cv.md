@@ -5,14 +5,14 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+[//]: # (Download my CV in PDF format.)
 
 
 ---
 
 ## Objective
 [//]: # (One or two sentences: what you are studying, and what you are looking for next.)
-As a mechanical engineering major with a minor in business, I am seeking opportunities for hands-on engineering experience.
+As a mechanical engineering major pursuing a business minor, I am seeking opportunities for meaningful hands-on engineering experience.
 
 ---
 
