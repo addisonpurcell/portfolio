@@ -36,6 +36,7 @@ As a mechanical engineering major with a minor in business, I am seeking opportu
   - Used calculation methods including the Method of Joints and Unit Load Method to calculate maximum tensile and compressive forces and deflection in each truss
   - Created final engineering drawings to allow for construction
 
+<br>
    
 - **Automobile Air-Conditioning System**:  
   *Performed calculations to allow for conversion from an R-134a air-conditioning system to an R-1234yf system*  
