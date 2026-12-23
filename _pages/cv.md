@@ -12,7 +12,7 @@ permalink: /cv/
 
 ## Objective
 [//]: # (One or two sentences: what you are studying, and what you are looking for next.)
-As a mechanical engineering major pursuing a business minor, I am seeking opportunities for meaningful hands-on engineering experience.
+As a mechanical engineering major, I am seeking opportunities for meaningful hands-on engineering experience.
 
 ---
 
