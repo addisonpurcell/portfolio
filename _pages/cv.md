@@ -35,7 +35,8 @@ As a mechanical engineering major with a minor in business, I am seeking opportu
   *Chose truss member configuration, cross-sectional design, and material to ensure pedestrian safety while minimizing the weight of the bridge*  
   - Used calculation methods including the Method of Joints and Unit Load Method to calculate maximum tensile and compressive forces and deflection in each truss
   - Created final engineering drawings to allow for construction
-    
+
+   
 - **Automobile Air-Conditioning System**:  
   *Performed calculations to allow for conversion from an R-134a air-conditioning system to an R-1234yf system*  
   - Calculated pressure, state properties, and performance metrics for a vapor-compression refrigeration cycle using R-1234yf
@@ -49,12 +50,12 @@ As a mechanical engineering major with a minor in business, I am seeking opportu
   [//]: # (- What you worked on) 
   [//]: # (- What came of it)  
 
----
+[//]: # (---)
 
 [//]: # (## Achievements & Certifications)
 [//]: # (- Certification, issuing organization, year)  
 
----
+[//]: # (---)
 
 ## Extracurricular Activities
 - Member of Cornell Nexus Project Team and the Community of Rural Engineers
